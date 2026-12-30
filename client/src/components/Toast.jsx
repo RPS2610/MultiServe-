@@ -33,7 +33,7 @@ function Toast({ toast, onClose }) {
             titleColor: "text-amber-900",
             bar: "bg-amber-500",
         },
-
+//
         info: {
             icon: Info,
             iconBg: "bg-indigo-100",
