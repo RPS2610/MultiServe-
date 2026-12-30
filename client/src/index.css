@@ -174,7 +174,7 @@ a {
    REDUCED MOTION
    ========================================================= */
 
-/* HTML */
+/* CSS */
 
 @media (prefers-reduced-motion: reduce) {
     html {
